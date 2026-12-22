@@ -1,0 +1,23 @@
+name: Framing
+options:
+  bundleIdPrefix: com.framing
+  deploymentTarget: { iOS: "16.0" }
+targets:
+  Framing:
+    type: application
+    platform: iOS
+    sources: [Sources, Assets.xcassets]
+    settings:
+      base:
+        SWIFT_VERSION: "5.0"
+        TARGETED_DEVICE_FAMILY: "1"
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        GENERATE_INFOPLIST_FILE: YES
+        ENABLE_PREVIEWS: YES
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
+        NSCameraUsageDescription: Framing necesita la cámara para tomar tus fotos.
+        NSPhotoLibraryAddUsageDescription: Framing guarda las fotos que tomas en tu galería.
